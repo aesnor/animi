@@ -43,7 +43,7 @@ export function PuzzleLoader({
     return (
       <div className="flex h-125 w-222.5 items-center justify-center gap-2 text-text-muted">
         <LoaderCircle className="size-8 animate-spin text-brand-cyan" />
-        <span className="text-sm font-medium">Loading today&apos;s anime frame...</span>
+        <span className="text-sm font-medium">Loading puzzle...</span>
       </div>
     );
   }
